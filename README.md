@@ -28,6 +28,8 @@ These crates build documents. Each one has its own API.
 - [rust-feed](https://github.com/RumenDamyanov/rust-feed) — RSS 2.0, Atom 1.0, and JSON Feed 1.1
 - [rust-calendar](https://github.com/RumenDamyanov/rust-calendar) — iCalendar events
 - [rust-seo](https://github.com/RumenDamyanov/rust-seo) — meta tags, JSON-LD, and a deterministic score
+- [rust-geolocation](https://github.com/RumenDamyanov/rust-geolocation) — Cloudflare country headers and language choice
+- [rust-chatbot](https://github.com/RumenDamyanov/rust-chatbot) — conversation state and a model trait
 
 ## Differences from the other vCard packages
 
