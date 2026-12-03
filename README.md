@@ -6,7 +6,6 @@
 [![codecov](https://codecov.io/gh/RumenDamyanov/rust-vcard/branch/master/graph/badge.svg)](https://codecov.io/gh/RumenDamyanov/rust-vcard)
 [![crates.io](https://img.shields.io/crates/v/rumenx-vcard.svg)](https://crates.io/crates/rumenx-vcard)
 [![docs.rs](https://docs.rs/rumenx-vcard/badge.svg)](https://docs.rs/rumenx-vcard)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.md)
 
 `rumenx-vcard` builds vCard 3.0 and 4.0 documents in Rust. It checks emails, URLs, and required names when you set them. It does not read files, open sockets, or depend on a web framework. Your application writes the HTTP response.
 
